@@ -9,7 +9,7 @@
 
 <h3 align="left">Conecta conmigo:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/álvaro-álvarez-silvero" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/álvaro-álvarez-silvero" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/álvaro-álvarez-silvero" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/álvaro-álvarez-silvero" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Lenguajes y tecnologías:</h3>
