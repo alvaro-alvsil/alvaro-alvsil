@@ -5,7 +5,7 @@
 
 - 📫 Puedes contactarme en **alvaroalvarezs02@gmail.com**
 
-- 📄 Mi CV [https://alvaro-alvsil.github.io/alvaro-alvsilv/curriculum_Alvaro_Alvarez.pdf](https://alvaro-alvsil.github.io/alvaro-alvsilv/curriculum_Alvaro_Alvarez.pdf)
+- 📄 Mi CV [https://alvaro-alvsil.github.io/alvaro-alvsil/curriculum_Alvaro_Alvarez.pdf](https://alvaro-alvsil.github.io/alvaro-alvsil/curriculum_Alvaro_Alvarez.pdf)
 
 <h3 align="left">Conecta conmigo:</h3>
 <p align="left">
